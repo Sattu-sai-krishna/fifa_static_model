@@ -1,0 +1,54 @@
+[
+  {
+    "feature": "skill_index",
+    "importance": 0.6311646143305352
+  },
+  {
+    "feature": "defense_score",
+    "importance": 0.11972917340829617
+  },
+  {
+    "feature": "attack_score",
+    "importance": 0.11126827758547864
+  },
+  {
+    "feature": "physical",
+    "importance": 0.05807147579976028
+  },
+  {
+    "feature": "defending",
+    "importance": 0.01754389255279882
+  },
+  {
+    "feature": "passing",
+    "importance": 0.013575823089860769
+  },
+  {
+    "feature": "shooting",
+    "importance": 0.011780333685989014
+  },
+  {
+    "feature": "dribbling",
+    "importance": 0.011478328353804934
+  },
+  {
+    "feature": "pace",
+    "importance": 0.009299581838456574
+  },
+  {
+    "feature": "age",
+    "importance": 0.007610534359102194
+  },
+  {
+    "feature": "position_enc",
+    "importance": 0.004757364987058547
+  },
+  {
+    "feature": "age_bucket_enc",
+    "importance": 0.002408020217400438
+  },
+  {
+    "feature": "preferred_foot_enc",
+    "importance": 0.0013125797914582166
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "best_model": "RandomForest",
+  "results": {
+    "LinearRegression": {
+      "MAE": 3.3,
+      "RMSE": 4.125,
+      "R2": 0.6282
+    },
+    "RandomForest": {
+      "MAE": 2.038,
+      "RMSE": 2.584,
+      "R2": 0.8541
+    },
+    "XGBoost": {
+      "MAE": 2.073,
+      "RMSE": 2.613,
+      "R2": 0.8508
+    }
+  }
+}
